@@ -1,2 +1,2 @@
-# Interactive Budget Planner
-A dynamic and intuitive full-stack web application designed to help users manage their personal finances with ease. Track your income, monitor expenses, and visualize your spending habits through a clean, modern interface.
+# About The Project
+In a world where managing personal finances is key, this tool provides a clear and straightforward solution. The Interactive Budget Planner was built to eliminate the complexity of traditional spreadsheets by offering at-a-glance financial summaries and visual data breakdowns. The goal was to create a seamless user experience, allowing for quick transaction entries and immediate feedback on one's financial health. This project demonstrates a full-stack application built with the MERN stack (MongoDB, Express, React, Node.js).
